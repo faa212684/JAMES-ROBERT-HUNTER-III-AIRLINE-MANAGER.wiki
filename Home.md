@@ -1,1 +1,1 @@
-### #Welcome to the American-Airline Management wiki!
+### #Welcome to the American-Airline Manager wiki!
